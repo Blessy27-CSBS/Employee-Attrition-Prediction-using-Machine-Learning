@@ -175,13 +175,6 @@ First-year employees leave at 34.50% rate vs 8% for 5+ year employees.
 - Monitor and redistribute overtime
 - Expected Impact: Address second-largest driver
 
-**3-MONTH IMPLEMENTATION ROADMAP:**
-
-| Phase | Timeline | Actions |
-|-------|----------|---------|
-| Phase 1 | Days 1-30 | Compensation audit, Design mentorship, Score current employees |
-| Phase 2 | Days 30-90 | Launch mentorship, Compensation adjustments, Pilot work-life changes |
-| Phase 3 | Days 90+ | Measure impact, Scale successful programs, Re-train model |
 
 **MODEL LIMITATIONS (CRITICAL TO KNOW):**
 
@@ -190,8 +183,6 @@ First-year employees leave at 34.50% rate vs 8% for 5+ year employees.
 3. **Prediction ≠ Causation:** Identifies WHO will leave, not WHY for each person
 4. **Class Imbalance:** Only 16% left; model more confident on "stayers" than "leavers"
 5. **No External Events:** Economic downturns, industry disruptions not factored
-
-**RECOMMENDATION:** Use as screening tool + follow up with 1-on-1 conversations
 
 ---
 
